@@ -1,4 +1,4 @@
-# Your own radio
+# <img src='icon.png' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> Your own radio
 
 Say **"play Emkay Chill"** and it plays: a media skill for OpenVoiceOS'
 media player (OCP), with three internet radio stations from
@@ -68,3 +68,7 @@ store's nightly test does the rest – <https://dev.emkay.ai/#store>.
 
 More on writing skills:
 [the OpenVoiceOS technical manual](https://openvoiceos.github.io/ovos-technical-manual/).
+
+## License
+
+Apache-2.0
